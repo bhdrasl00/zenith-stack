@@ -2,7 +2,12 @@
 
 [TR] Bu dökümanın [Türkçe versiyonuna buradan](README_TR.md) ulaşabilirsiniz.
 
-![ZenithStack Banner](https://images.unsplash.com/photo-1558494949-ef010cbdcc48?auto=format&fit=crop&q=80&w=2000)
+<img width="1080" height="720" alt="image" src="https://github.com/user-attachments/assets/2a010073-fe41-47a4-8d97-1787d1f8438e" />
+<img width="1080" height="720" alt="image" src="https://github.com/user-attachments/assets/81ba61e5-cd9c-48e8-9945-dd16a369dc1d" />
+<img width="1080" height="720" alt="image" src="https://github.com/user-attachments/assets/408be29a-1c31-47c9-9c63-006e9b950dd6" />
+
+
+
 
 Welcome to **ZenithStack**, an ultra-premium, "God Mode" standard data center management and showcase platform. This project represents the pinnacle of modern web design, featuring high-fidelity animations, real-time metrics, and a futuristic aesthetic tailored for the elite web hosting industry.
 
